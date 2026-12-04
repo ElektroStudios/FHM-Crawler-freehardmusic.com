@@ -130,6 +130,7 @@ This work relies on the following technologies and libraries:
 
  - [.NET Framework](https://dotnet.microsoft.com/en-us/download/dotnet-framework)
  - [Html Agility Pack (HAP)](https://html-agility-pack.net/)
+ - The cookie retrieval helper in `InternetUtil.vb` is a modified VB.NET port of C# code by [Alkampfer](https://stackoverflow.com/questions/3382498/is-it-possible-to-transfer-authentication-from-webbrowser-to-webrequest/3458672#3458672), also reproduced by [Jaanus on Stack Overflow](https://stackoverflow.com/questions/15049877/getting-webbrowser-cookies-to-log-in/15052664#15052664). The original contributions are licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 
 ## ⚠️ Disclaimer
 
